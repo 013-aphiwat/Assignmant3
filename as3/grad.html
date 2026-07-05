@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <header>
+            <script>
+                let scores = [78, 92, 45, 67, 88, 54, 39, 81, 95, 72];
+                document.write("คะแนนทั้งหมด = ",scores,"<br>");
+
+                let total = 0;
+                for (let i = 0; i < scores.length; i++) {
+                    total += scores[i];
+                }
+                document.write("คะแนนรวม = ",total,"<br>");
+
+                let avg = 0;
+                avg = total/scores.length;
+                document.write("คะแนนเฉลี่ย = ",avg,"<br>");
+
+                let pass = 0;
+                let fail = 0;
+                for (let i = 0; i < scores.length; i++) {
+                    if (scores[i] >= 50) {
+                    pass++;
+                    } else {
+                    fail++;
+                    }
+                }
+                document.write("คนที่สอบผ่าน = ",pass,"<br>");
+                document.write("คนที่สอบไม่ผ่าน = ",fail,"<br>");
+            </script>
+        </header>
+    </body>
+</html>
